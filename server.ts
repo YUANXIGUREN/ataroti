@@ -21,13 +21,17 @@ function getAiClient() {
       console.warn("WARNING: GEMINI_API_KEY environment variable is not set. AI interpretations will fall back to local rule-based outlines.");
       return null;
     }
+    const httpOptions: any = {
+      headers: {
+        'User-Agent': 'aistudio-build',
+      }
+    };
+    if (process.env.GEMINI_API_BASE_URL) {
+      httpOptions.baseUrl = process.env.GEMINI_API_BASE_URL;
+    }
     aiClient = new GoogleGenAI({
       apiKey,
-      httpOptions: {
-        headers: {
-          'User-Agent': 'aistudio-build',
-        }
-      }
+      httpOptions
     });
   }
   return aiClient;
