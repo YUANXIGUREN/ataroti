@@ -1,0 +1,6 @@
+{
+  "name": "塔罗疗愈与占星骰子",
+  "description": "提供每日抽牌、多类牌阵问题占卜，支持鼠标滑过动态抽取、韦特塔罗牌义库、占星骰子占卜以及AI深度疗愈解读与记录分享。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
