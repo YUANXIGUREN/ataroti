@@ -38,8 +38,8 @@ export default function DonationBox({ className = '' }: DonationBoxProps) {
           <span className="flex items-center gap-1 text-[11px] text-neutral-500">
             <Mail className="w-3.5 h-3.5 text-neutral-600 shrink-0" />
             定制占卜/合作意见反馈：
-            <a href="wechat：yuanxiguren（微信号）" className="text-amber-500/70 hover:text-amber-400 font-mono underline transition-colors">
-              wechat：yuanxiguren（微信号）
+            <a href="mailto:yuanxiguren@163.com" className="text-amber-500/70 hover:text-amber-400 font-mono underline transition-colors">
+              yuanxiguren@163.com
             </a>
           </span>
         </div>
